@@ -1,0 +1,354 @@
+{
+  "drift": {
+    "rows": [
+      15793,
+      12430
+    ],
+    "share_drifted": 0.8182,
+    "drifted": [
+      "ingredients_count",
+      "n_allergens",
+      "n_traces",
+      "completeness",
+      "scans",
+      "expected_diet",
+      "label_source",
+      "predicted_diet",
+      "rule"
+    ],
+    "columns": {
+      "ingredients_chars": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0928
+      },
+      "ingredients_count": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": true,
+        "score": 0.1283
+      },
+      "n_allergens": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": true,
+        "score": 0.1926
+      },
+      "n_traces": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": true,
+        "score": 0.2801
+      },
+      "has_allergen_tags": {
+        "method": "Jensen-Shannon distance",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0688
+      },
+      "completeness": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": true,
+        "score": 1.5983
+      },
+      "scans": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": true,
+        "score": 4.8253
+      },
+      "expected_diet": {
+        "method": "Jensen-Shannon distance",
+        "threshold": 0.1,
+        "drifted": true,
+        "score": 0.314
+      },
+      "label_source": {
+        "method": "Jensen-Shannon distance",
+        "threshold": 0.1,
+        "drifted": true,
+        "score": 0.3865
+      },
+      "predicted_diet": {
+        "method": "Jensen-Shannon distance",
+        "threshold": 0.1,
+        "drifted": true,
+        "score": 0.2902
+      },
+      "rule": {
+        "method": "Jensen-Shannon distance",
+        "threshold": 0.1,
+        "drifted": true,
+        "score": 0.2908
+      }
+    }
+  },
+  "control": {
+    "rows": [
+      7896,
+      7897
+    ],
+    "share_drifted": 0.0,
+    "drifted": [],
+    "columns": {
+      "ingredients_chars": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0311
+      },
+      "ingredients_count": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0189
+      },
+      "n_allergens": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0124
+      },
+      "n_traces": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0209
+      },
+      "has_allergen_tags": {
+        "method": "Jensen-Shannon distance",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0032
+      },
+      "completeness": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0146
+      },
+      "scans": {
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0203
+      },
+      "expected_diet": {
+        "method": "Jensen-Shannon distance",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0144
+      },
+      "label_source": {
+        "method": "Jensen-Shannon distance",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0172
+      },
+      "predicted_diet": {
+        "method": "Jensen-Shannon distance",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0138
+      },
+      "rule": {
+        "method": "Jensen-Shannon distance",
+        "threshold": 0.1,
+        "drifted": false,
+        "score": 0.0162
+      }
+    }
+  },
+  "within_diet_evidence_drift": {
+    "vegan": {
+      "rows": [
+        1998,
+        6598
+      ],
+      "share_drifted": 0.2,
+      "drifted": [
+        "ingredients_chars"
+      ],
+      "columns": {
+        "ingredients_chars": {
+          "method": "Wasserstein distance (normed)",
+          "threshold": 0.1,
+          "drifted": true,
+          "score": 0.1057
+        },
+        "ingredients_count": {
+          "method": "Wasserstein distance (normed)",
+          "threshold": 0.1,
+          "drifted": false,
+          "score": 0.0412
+        },
+        "n_allergens": {
+          "method": "Wasserstein distance (normed)",
+          "threshold": 0.1,
+          "drifted": false,
+          "score": 0.0549
+        },
+        "n_traces": {
+          "method": "Wasserstein distance (normed)",
+          "threshold": 0.1,
+          "drifted": false,
+          "score": 0.0492
+        },
+        "has_allergen_tags": {
+          "method": "Jensen-Shannon distance",
+          "threshold": 0.1,
+          "drifted": false,
+          "score": 0.0229
+        }
+      }
+    },
+    "vegetarian": {
+      "rows": [
+        1730,
+        944
+      ],
+      "share_drifted": 0.6,
+      "drifted": [
+        "ingredients_chars",
+        "ingredients_count",
+        "n_allergens"
+      ],
+      "columns": {
+        "ingredients_chars": {
+          "method": "Wasserstein distance (normed)",
+          "threshold": 0.1,
+          "drifted": true,
+          "score": 0.2809
+        },
+        "ingredients_count": {
+          "method": "Wasserstein distance (normed)",
+          "threshold": 0.1,
+          "drifted": true,
+          "score": 0.3806
+        },
+        "n_allergens": {
+          "method": "Wasserstein distance (normed)",
+          "threshold": 0.1,
+          "drifted": true,
+          "score": 0.1372
+        },
+        "n_traces": {
+          "method": "Jensen-Shannon distance",
+          "threshold": 0.1,
+          "drifted": false,
+          "score": 0.0231
+        },
+        "has_allergen_tags": {
+          "method": "Jensen-Shannon distance",
+          "threshold": 0.1,
+          "drifted": false,
+          "score": 0.0302
+        }
+      }
+    },
+    "non-vegetarian": {
+      "rows": [
+        12065,
+        4888
+      ],
+      "share_drifted": 0.2,
+      "drifted": [
+        "n_traces"
+      ],
+      "columns": {
+        "ingredients_chars": {
+          "method": "Wasserstein distance (normed)",
+          "threshold": 0.1,
+          "drifted": false,
+          "score": 0.0231
+        },
+        "ingredients_count": {
+          "method": "Wasserstein distance (normed)",
+          "threshold": 0.1,
+          "drifted": false,
+          "score": 0.092
+        },
+        "n_allergens": {
+          "method": "Wasserstein distance (normed)",
+          "threshold": 0.1,
+          "drifted": false,
+          "score": 0.0431
+        },
+        "n_traces": {
+          "method": "Wasserstein distance (normed)",
+          "threshold": 0.1,
+          "drifted": true,
+          "score": 0.2147
+        },
+        "has_allergen_tags": {
+          "method": "Jensen-Shannon distance",
+          "threshold": 0.1,
+          "drifted": false,
+          "score": 0.0073
+        }
+      }
+    }
+  },
+  "quality_test_split": {
+    "reference": {
+      "n": 3074,
+      "accuracy": 0.9564085881587508,
+      "coverage": 1.0,
+      "false_safe_vegetarian": 0.035364294844482315,
+      "false_safe_vegan": 0.02765321375186846,
+      "false_unsafe": 0.08542713567839195,
+      "recall_vegan": 0.914572864321608,
+      "precision_vegan": 0.8310502283105022,
+      "recall_vegetarian": 0.9483282674772037,
+      "precision_vegetarian": 0.8764044943820225,
+      "recall_non_vegetarian": 0.9646357051555177,
+      "precision_non_vegetarian": 0.9929824561403509
+    },
+    "current": {
+      "n": 2408,
+      "accuracy": 0.9522425249169435,
+      "coverage": 1.0,
+      "false_safe_vegetarian": 0.02654867256637168,
+      "false_safe_vegan": 0.02119815668202765,
+      "false_unsafe": 0.06349206349206349,
+      "recall_vegan": 0.9365079365079365,
+      "precision_vegan": 0.9817749603803486,
+      "recall_vegetarian": 0.9613259668508287,
+      "precision_vegetarian": 0.7372881355932204,
+      "recall_non_vegetarian": 0.9734513274336283,
+      "precision_non_vegetarian": 0.967032967032967
+    }
+  },
+  "diet_mix": {
+    "reference": {
+      "non-vegetarian": 0.7639,
+      "vegan": 0.1265,
+      "vegetarian": 0.1095
+    },
+    "current": {
+      "vegan": 0.5308,
+      "non-vegetarian": 0.3932,
+      "vegetarian": 0.0759
+    }
+  },
+  "rule_mix": {
+    "reference": {
+      "meat-word": 0.6935,
+      "vegan-clean": 0.1348,
+      "animal-product": 0.1175,
+      "cure-only": 0.0265,
+      "meat-in-name": 0.0258,
+      "vegan-with-traces": 0.002
+    },
+    "current": {
+      "vegan-clean": 0.4969,
+      "meat-word": 0.372,
+      "animal-product": 0.0986,
+      "meat-in-name": 0.0141,
+      "vegan-with-traces": 0.0092,
+      "cure-only": 0.0092
+    }
+  }
+}

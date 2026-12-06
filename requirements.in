@@ -1,0 +1,5 @@
+# Evidently: same 0.7 line as the course notebook (0.7.0), latest patch
+evidently==0.7.23
+pandas<3  # evidently 0.7.23 imports pandas.core.dtypes.common.infer_dtype_from_object, removed in pandas 3
+pyarrow
+pytest

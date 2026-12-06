@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# the OFF snapshot (README step 1, `dvc get`) and everything built from it
+data/off_products.parquet
+data/off_eval.parquet
+data/reference.parquet
+data/current.parquet
+# local notes
+PROGRESS.md
+# Evidently HTML reports (≈4 MB each): rebuilt by `python -m src.reports`; screenshots in assets/
+reports/*.html

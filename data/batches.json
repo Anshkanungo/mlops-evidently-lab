@@ -1,0 +1,60 @@
+{
+  "snapshot": "off_products.parquet",
+  "snapshot_md5": "b80c6224ba53b6ed3af1e6050a124551",
+  "labelled_products": 28223,
+  "cutoff": "2025-01-01",
+  "reference": {
+    "rows": 15793,
+    "edited": [
+      "2015-08-20",
+      "2024-12-31"
+    ],
+    "by_diet": {
+      "non-vegetarian": 12065,
+      "vegan": 1998,
+      "vegetarian": 1730
+    },
+    "test_rows": 3074,
+    "test_metrics": {
+      "n": 3074,
+      "accuracy": 0.9564085881587508,
+      "coverage": 1.0,
+      "false_safe_vegetarian": 0.035364294844482315,
+      "false_safe_vegan": 0.02765321375186846,
+      "false_unsafe": 0.08542713567839195,
+      "recall_vegan": 0.914572864321608,
+      "precision_vegan": 0.8310502283105022,
+      "recall_vegetarian": 0.9483282674772037,
+      "precision_vegetarian": 0.8764044943820225,
+      "recall_non_vegetarian": 0.9646357051555177,
+      "precision_non_vegetarian": 0.9929824561403509
+    }
+  },
+  "current": {
+    "rows": 12430,
+    "edited": [
+      "2025-01-01",
+      "2026-10-24"
+    ],
+    "by_diet": {
+      "vegan": 6598,
+      "non-vegetarian": 4888,
+      "vegetarian": 944
+    },
+    "test_rows": 2408,
+    "test_metrics": {
+      "n": 2408,
+      "accuracy": 0.9522425249169435,
+      "coverage": 1.0,
+      "false_safe_vegetarian": 0.02654867256637168,
+      "false_safe_vegan": 0.02119815668202765,
+      "false_unsafe": 0.06349206349206349,
+      "recall_vegan": 0.9365079365079365,
+      "precision_vegan": 0.9817749603803486,
+      "recall_vegetarian": 0.9613259668508287,
+      "precision_vegetarian": 0.7372881355932204,
+      "recall_non_vegetarian": 0.9734513274336283,
+      "precision_non_vegetarian": 0.967032967032967
+    }
+  }
+}
